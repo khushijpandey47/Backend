@@ -1,0 +1,20 @@
+{
+  "name": "cdbackend",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "license": "ISC",
+  "author": "khushi pandey",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
